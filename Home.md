@@ -20,12 +20,12 @@ Il sera possible d'accélérer le temps afin que la simulation soit plus rapide.
 # 4. Profil concerné:
 Martin Fourmi est entomologiste. Il aimerait donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
 
-# 5. Fonctionalités:
+# 5. Fonctionnalités:
 - L'utilisateur va pouvoir entrer des paramètres de base comme la taille de la colonie, la quantités de nourriture, la race des fourmis,...
 - Il y aura la possibilité d'accélérer le temps afin que la simulation soit réalisée plus rapidement et de passer au jour suivant si on le souhaite.
-- Apparition d'éléments aléatoires lors de la simulation, par exemple une tempète, une l'attaque de la colonie, ...
+- Apparition d'éléments aléatoires lors de la simulation, par exemple une tempête, une l'attaque de la colonie, ...
 - L’utilisateur peut choisir le climat ainsi que le pays dans lequel la simulation aura lieu.
-- Une interface graphique qui permet de voir la construction des galerie lors de la simulation ainsi que l'environement extérieur de la colonie.
+- Une interface graphique qui permet de voir la construction des galerie lors de la simulation ainsi que l’environnement extérieur de la colonie.
 - Affichage des différents rôles qu'ont les fourmis dans la colonie.
 - Affichage des différents événement qui arrive lors de la journée dans un petit encadré. Par exemple les naissances, les morts, l'augmentation de la nourriture,...
 
@@ -37,7 +37,7 @@ L'équipe de développement prévoit de se réunir une fois par semaine pour dis
 ## Dates clés:
 - Le MVP sera réalisé et présenté pour la semaine du 6 novembre.
 - Les spécifications seront remises pour la semaine du 20 novembre.
-- Une version finie et fonctionelle sera présentée la semaine du 27 novembre.
+- Une version finie et fonctionnelle sera présentée la semaine du 27 novembre.
 - Le développement se terminera à la fin du semestre en décembre.
 
 # 8. Produit minimum viable, à développer en premier:
