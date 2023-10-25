@@ -18,9 +18,16 @@ Le programme permettra à l'utilisateur de modifier différents paramètres de l
 Il sera possible d'accélérer le temps afin que la simulation soit plus rapide.
 
 # 4. Profil concerné:
-Martin Fourmi est entomologue. Il aimerais donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
+Martin Fourmi est entomologiste. Il aimerait donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
 
-# 5.
+# 5. Fonctionalités:
+- L'utilisateur va pouvoir entrer des paramètres de base comme la taille de la colonie, la quantités de nourriture, la race des fourmis,...
+- Il y aura la possibilité d'accélérer le temps afin que la simulation soit réalisée plus rapidement et de passer au jour suivant si on le souhaite.
+- Apparition d'éléments aléatoires lors de la simulation, par exemple une tempète, une l'attaque de la colonie, ...
+- L’utilisateur peut choisir le climat ainsi que le pays dans lequel la simulation aura lieu.
+- Une interface graphique qui permet de voir la construction des galerie lors de la simulation ainsi que l'environement extérieur de la colonie.
+- Affichage des différents rôles qu'ont les fourmis dans la colonie.
+- Affichage des différents événement qui arrive lors de la journée dans un petit encadré. Par exemple les naissances, les morts, l'augmentation de la nourriture,...
 
 # 6. Contraintes:
 Le programme sera fait en Python car on considère ce langage comme le plus approprié pour ce type de projet.
