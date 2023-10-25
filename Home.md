@@ -28,6 +28,7 @@ Martin Fourmi est entomologiste. Il aimerait donc une simulation réaliste qui l
 - Une interface graphique qui permet de voir la construction des galerie lors de la simulation ainsi que l’environnement extérieur de la colonie.
 - Affichage des différents rôles qu'ont les fourmis dans la colonie.
 - Affichage des différents événement qui arrive lors de la journée dans un petit encadré. Par exemple les naissances, les morts, l'augmentation de la nourriture,...
+- Sauvegarde/chargement d'une progression.
 
 # 6. Contraintes:
 Le programme sera fait en Python car on considère ce langage comme le plus approprié pour ce type de projet.
