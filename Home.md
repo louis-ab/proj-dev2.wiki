@@ -1,23 +1,23 @@
-# Présentation du contexte de la problématique:
+# 1 Présentation du contexte de la problématique:
 ## 1.1 Client:
 Martin Fourmis, chercheur au musée d'histoire naturelle qui a fait des études d'entomologie et qui adorait passer son temps à observer les insectes dans son jardin. Il est un spécialiste sur les fourmis.
 ## 1.2 Besoin
 Il aimerais une application qui permettrais de simuler différentes situations dans une fourmilière en y mettant différents paramètre et voir en combien de temps la survie va durer.
 
-# Partie Prenante au projet
+# 2 Partie Prenante au projet
 ## 2.1 Client
 Martin Fourmi.
 ## 2.2 Prestataires
 EPHEC-TI groupe 2TL2-5 composé de Thierry Laloux, Patrycja Drewnoska et Louis Abraham représentés par Mr Dubruille.
 
-# Objectif du projet:
+# 3 Objectif du projet:
 Développer un programme qui permetra à Martin Fourmi de simuler différents aspects d'une colonie de fourmis. Le résultat lui permettra d'observer l'évolution de la colonie à travers le temps et de voir comment elle s'adapte ou non à différentes conditions.
 
-# Profil concerné:
+# 4 Profil concerné:
 Martin Fourmi est entomologue. Il aimerais donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
 
-# Contraintes:
+# 7 Contraintes:
 Le programme sera fait en Python car on considère ce langage comme le plus approprié pour ce type de projet.
 
-# Minimum Viable Product:
+# 9 Minimum Viable Product:
 Pour la première itération de notre programme, nous allons faire en sorte de pouvoir créer une simulation simple d'une colonie de fourmis. La simulation prend comme paramètre la quantité de nourriture initiale et les caractéristiques de ces fourmis (consommation de nourriture, temps de croissance, etc). Une fois lancée, elle affiche le nombre d'œufs, de larves et de fourmis adultes de la colonie à chaque pas de temps. La vitesse du temps sera réglable, il sera possible d'accélérer le temps ou de le laisser à une vitesse normale.
