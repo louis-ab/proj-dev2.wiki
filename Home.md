@@ -6,7 +6,7 @@ Il aimerais une application qui permettrais de simuler différentes situations d
 
 # Partie Prenante au projet
 ## 2.1 Client
-Martin Fourmis.
+Martin Fourmi.
 ## 2.2 Prestataires
 EPHEC-TI groupe 2TL2-5 composé de Thierry Laloux, Patrycja Drewnoska et Louis Abraham représentés par Mr Dubruille.
 
