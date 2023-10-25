@@ -8,7 +8,7 @@ Il aimerais une application qui permettrais de simuler différentes situations d
 ## 2.1 Client
 Martin Fourmis.
 ## 2.2 Prestataires
-EPHEC-TI groupe 2TL2-5 représentés par Mr Dubruille.
+EPHEC-TI groupe 2TL2-5 composé de Thierry Laloux, Patrycja Drewnoska et Louis Abraham représentés par Mr Dubruille.
 
 # Objectif du projet:
 Développer un programme qui permetra à Martin Fourmi de simuler différents aspects d'une colonie de fourmis. Le résultat lui permettra d'observer l'évolution de la colonie à travers le temps et de voir comment elle s'adapte ou non à différentes conditions.
