@@ -13,6 +13,10 @@ EPHEC-TI groupe 2TL2-5 composé de Thierry Laloux, Patrycja Drewnoska et Louis A
 # 3. Objectif du projet:
 Développer un programme qui permetra à Martin Fourmi de simuler différents aspects d'une colonie de fourmis. Le résultat lui permettra d'observer l'évolution de la colonie à travers le temps et de voir comment elle s'adapte ou non à différentes conditions.
 
+Le programme permettra à l'utilisateur de modifier différents paramètres de la colonie, tels que la taille de la colonie, la quantité de nourriture de départ, le climat dans lequel on se trouve, s'il y a une reine ou non,... Le programme sera ainsi capable de jouer différents scénarios en fonction des paramètres de départ. On pourra ainsi voir quels impacts sur la colonie de fourmis ont certains facteurs.
+
+Il sera possible d'accélérer le temps afin que la simulation soit plus rapide.
+
 # 4. Profil concerné:
 Martin Fourmi est entomologue. Il aimerais donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
 
