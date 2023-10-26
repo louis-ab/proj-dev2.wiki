@@ -1,24 +1,24 @@
 # 1. Présentation du contexte de la problématique:
 ## 1.1 Client:
-Martin Fourmis, chercheur au musée d'histoire naturelle qui a fait des études d'entomologie et qui adorait passer son temps à observer les insectes dans son jardin. Il est un spécialiste sur les fourmis.
+Martin Fourmiz, chercheur au musée d'histoire naturelle qui a fait des études d'entomologie et qui adorait passer son temps à observer les insectes dans son jardin. Il est un spécialiste sur les fourmis.
 ## 1.2 Besoin
 Il aimerais une application qui permettrais de simuler différentes situations dans une fourmilière en y mettant différents paramètre et voir en combien de temps la survie va durer.
 
 # 2. Partie Prenante au projet
 ## 2.1 Client
-Martin Fourmi.
+Martin Fourmiz.
 ## 2.2 Prestataires
 EPHEC-TI groupe 2TL2-5 composé de Thierry Laloux, Patrycja Drewnoska et Louis Abraham représentés par Mr Dubruille.
 
 # 3. Objectif du projet:
-Développer un programme qui permettra à Martin Fourmi de simuler différents aspects d’une colonie de fourmis. Le résultat lui permettra d’observer l’évolution de la colonie à travers le temps et de voir comment elle s’adapte ou non à différentes conditions.
+Développer un programme qui permettra à Martin Fourmiz de simuler différents aspects d’une colonie de fourmis. Le résultat lui permettra d’observer l’évolution de la colonie à travers le temps et de voir comment elle s’adapte ou non à différentes conditions.
 
 Le programme permettra à l'utilisateur de modifier différents paramètres de la colonie, tels que la taille de la colonie, la quantité de nourriture de départ, le climat dans lequel on se trouve, s'il y a une reine ou non,... Le programme sera ainsi capable de jouer différents scénarios en fonction des paramètres de départ. On pourra ainsi voir quels impacts sur la colonie de fourmis ont certains facteurs.
 
 Il sera possible d'accélérer le temps afin que la simulation soit plus rapide.
 
 # 4. Profil concerné:
-Martin Fourmi est entomologiste. Il aimerait donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
+Martin Fourmiz est entomologiste. Il aimerait donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
 
 # 5. Fonctionnalités:
 - L'utilisateur va pouvoir entrer des paramètres de base comme la taille de la colonie, la quantité de nourriture, la race des fourmis, le climat dans lequel la simulation aura lieu, ...
@@ -33,6 +33,7 @@ Martin Fourmi est entomologiste. Il aimerait donc une simulation réaliste qui l
 Le programme sera fait en Python car on considère ce langage comme le plus approprié pour ce type de projet.
 
 # 7. Gestion du projet:
+Le coût total est de 50'000€.
 L'équipe de développement prévoit de se réunir une fois par semaine pour discuter de l'avancement du projet.
 ## Dates clés:
 - Le MVP sera réalisé et présenté pour la semaine du 6 novembre.
