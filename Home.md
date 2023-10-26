@@ -33,7 +33,7 @@ Martin Fourmiz est entomologiste. Il aimerait donc une simulation réaliste qui 
 Le programme sera fait en Python car on considère ce langage comme le plus approprié pour ce type de projet.
 
 # 7. Gestion du projet:
-Le coût total est de 50'000€.
+Le coût total est de 40'000€.
 
 L'équipe de développement prévoit de se réunir une fois par semaine pour discuter de l'avancement du projet.
 ## Dates clés:
