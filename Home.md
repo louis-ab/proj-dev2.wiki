@@ -34,6 +34,7 @@ Le programme sera fait en Python car on considère ce langage comme le plus appr
 
 # 7. Gestion du projet:
 Le coût total est de 50'000€.
+
 L'équipe de développement prévoit de se réunir une fois par semaine pour discuter de l'avancement du projet.
 ## Dates clés:
 - Le MVP sera réalisé et présenté pour la semaine du 6 novembre.
