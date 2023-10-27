@@ -43,4 +43,4 @@ L'équipe de développement prévoit de se réunir une fois par semaine pour dis
 - Le développement se terminera à la fin du semestre en décembre.
 
 # 8. Produit minimum viable, à développer en premier:
-Pour la première itération de notre programme, nous allons faire en sorte de pouvoir créer une simulation simple d'une colonie de fourmis. La simulation prend comme paramètre la quantité de nourriture initiale et les caractéristiques de ces fourmis (consommation de nourriture, temps de croissance, etc). Une fois lancée, elle affiche le nombre d'œufs, de larves et de fourmis adultes de la colonie à chaque pas de temps. La vitesse du temps sera réglable, il sera possible d'accélérer le temps ou de le laisser à une vitesse normale.
+Pour la première itération de notre programme, nous allons faire en sorte de pouvoir créer une simulation simple d'une colonie de fourmis. La simulation n'a pas de paramètre. Elle démarre avec une certaine quantité de nourriture, fourmis adultes, d'œufs et de larves. Une fois lancée, elle affiche le nombre de fourmis de chaque type dans la colonie à chaque pas de temps.
