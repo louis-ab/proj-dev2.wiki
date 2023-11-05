@@ -15,7 +15,7 @@ Développer un programme qui permettra à Martin Fourmiz de simuler différents 
 
 Le programme permettra à l'utilisateur de modifier différents paramètres de la colonie, tels que la taille de la colonie, la quantité de nourriture de départ, le climat dans lequel on se trouve, s'il y a une reine ou non,... Le programme sera ainsi capable de jouer différents scénarios en fonction des paramètres de départ. On pourra ainsi voir quels impacts sur la colonie de fourmis ont certains facteurs.
 
-Il sera possible d'accélérer le temps afin que la simulation soit plus rapide.
+Il sera possible d'accélérer la vitesse du temps afin que la simulation soit plus rapide.
 
 # 4. Profil concerné:
 Martin Fourmiz est entomologiste. Il aimerait donc une simulation réaliste qui lui serve dans son travail. Il sera l'unique utilisateur du programme.
