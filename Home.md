@@ -1,6 +1,6 @@
 # 1. Présentation du contexte de la problématique:
 ## 1.1 Client:
-Martin Fourmiz, chercheur au musée d'histoire naturelle qui a fait des études d'entomologie et qui adorait passer son temps à observer les insectes dans son jardin. Il est un spécialiste sur les fourmis.
+Martin Fourmiz, chercheur au musée d'histoire naturelle qui a fait des études d'entomologie et qui adorait passer son temps à observer les insectes dans son jardin. Il est un spécialiste des fourmis.
 ## 1.2 Besoin
 Il aimerait une application qui permettrais de simuler différentes situations dans une fourmilière en y mettant différents paramètre et voir combien de temps la survie va durer.
 
