@@ -1,1 +1,1 @@
-.
+Pour lancer la simulation il faut lancer l'exécution du fichier python. La simulation commencera toute seule. Il est possible d'accélérer le 
