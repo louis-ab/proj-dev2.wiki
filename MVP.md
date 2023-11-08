@@ -1,3 +1,6 @@
+### Commit du MVP :
+https://github.com/louis-ab/proj-dev2/commit/843563d54b71359180db94862431b328e7b0e5ff
+
 ### Utilisation :
 Pour lancer la simulation, il faut exécuter le fichier Python. La simulation commencera automatiquement. Il est possible d'accélérer le temps et aussi de passer au jour suivant grâce à des boutons situés à gauche de l'écran.
 
