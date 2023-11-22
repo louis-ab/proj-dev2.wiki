@@ -1,4 +1,5 @@
-![schema drawio](https://github.com/louis-ab/proj-dev2/assets/148984332/fd379f6f-1889-4f54-8756-b218a93abd0c)
+![architecture](https://github.com/louis-ab/proj-dev2/assets/147056896/0e4e2549-31d9-4f67-816e-9d3c7dea9973)
+
 
 
 
