@@ -2,6 +2,5 @@
 
 
 
+![UML_fourmis(4)](https://github.com/louis-ab/proj-dev2/assets/147056896/c4b37e4f-d2a4-415d-8d36-c53f46563f23)
 
-
-![UML_fourmis(3) drawio](https://github.com/louis-ab/proj-dev2/assets/147056896/9fb6dab1-3029-41d0-bfda-eb0dc0685fba)
