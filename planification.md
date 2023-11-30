@@ -6,7 +6,7 @@ Fichier : https://github.com/louis-ab/proj-dev2/blob/main/planification_ProjetFo
 
 
 
-## Points positif du groupe:
+## Points positifs du groupe:
 - tous le monde participe à l'avancement du projet 
 - tous le monde respecte les deadlines
 - tous le monde fais des commits sur github
