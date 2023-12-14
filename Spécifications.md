@@ -1,6 +1,10 @@
 Nos spécifications :
 ### Louis : 
 * Sauvegarde.sauve
+        sauvegarde l'état de la colonie et du temps dans un fichier json
+        PRE : -
+        POST : l'état est sauvegardé dans un fichier JSON.
+        RAISES : IOError si le fichier ne peut pas être ouvert/créé en lecture.
 * Sauvegarde.charge
 * Sauvegarde.sauve_interface
 * Sauvegarde.charge_interface
