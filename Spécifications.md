@@ -90,7 +90,9 @@ Nos spécifications :
 
         met à jour les données de temps
 
-        PRE: le jour, l'heure et la vitesse de l'objet Temps
+        PRE: le jour de l'objet Temps qui est un entier retourné sous forme de chaine,
+             l'heure de l'objet Temps qui est un entier retourné sous forme de chaine,
+             et la vitesse de l'objet Temps qui est un entier
         POST: modifie le jour et l'heure.
               modifie dans l'interface graphique :
               - la configuration de l'heure qui affiche l'heure dans la simulation
@@ -101,8 +103,9 @@ Nos spécifications :
 
         met à jour les stats de la colonie
 
-        PRE: les différents type de fourmis et le total de nourriture de l'objet Colonie et des images de la variable
-             CheminsImages.
+        PRE: les différents type de fourmis de l'objet Colonie qui sont des entiers,
+             le total de nourriture de l'objet Colonie qui est un entier,
+             et des images de la variable CheminsImages qui est une liste.
         POST: modifie le nombre des différents types de fourmis et le total de nourriture dans l'objet Colonie.
               modifie dans l'interface graphique :
               - la configuration de reine si la reine est egal à 0,
@@ -117,10 +120,13 @@ Nos spécifications :
 
         générer un evenement aleatoire
 
-        PRE: la taille de la colonie, une liste des événements aléatoire, le poids des évènements aléatoire, le total de
-             nourriture de la colonie et le type de chaque fourmis de la liste des fourmis de l'objet Colonie.
-        POST: si la taille de la colonie de l'objet Colonie est supérieur à 1000, on génère un evenement aleatoire.
-              - si l'évènement génèrer ne fait pas de mort, on renvoie un message qui dit de combien la colonie a augmenté
+        PRE: la taille de la colonie de l'objet Colonie qui est un entier,
+             une liste des événements aléatoire de l'objet Colonie qui est une liste,
+             le poids des évènements aléatoire de l'objet Colonie qui est une liste,
+             le total de nourriture de l'objet Colonie qui est un entier
+             et le type de chaque fourmis de la liste des fourmis de l'objet Colonie qui est une liste.
+        POST: si la taille de la colonie de l'objet Colonie est supérieur à 1000, on génère un évènement aléatoire.
+              - si l'évènement générer ne fait pas de mort, on renvoie un message qui dit de combien la colonie a augmenté
               et on modifie la taille de la colonie ou de combien de nourriture bonus a été trouver et on modifie le total
               de nourriture de l'objet Colonie.
               - si l'évènement génèrer fais des morts, on renvoie un message qui dit le nombre de fourmis mortes et qui
@@ -133,8 +139,9 @@ Nos spécifications :
 
         augmentation de la nourriture
 
-        PRE: la taille de la colonie, le type de chaque fourmis de la liste des fourmis et la quantité de nourriture de
-             l'objet Colonie.
+        PRE: la taille de la colonie de l'objet Colonie qui est un entier,
+             le type de chaque fourmis de la liste des fourmis de l'objet Colonie qui est une liste
+             et la quantité de nourriture de l'objet Colonie qui est un entier.
         POST: si la taille de la colonie de l'objet Colonie est d'au moins 1 et que son stade est 'adulte',
               on modifie le quantité de nourriture de l'objet Colonie qui est rapporté chaque jour et
               qui est de 1 ou 2 nourritures par fourmis adulte.
@@ -143,8 +150,8 @@ Nos spécifications :
 
         met à jour le nombre de naissance et de décès
 
-        PRE: colonie est un Objet Colonie qui possède les variables naissances et morts.
-        POST: si il n'y a aucune naissance et aucun décès, un message precis est envoyé
+        PRE: colonie est un Objet Colonie qui possède les variables naissances et morts qui sont des entiers.
+        POST: si il n'y a aucune naissance et aucun décès, un message précis est envoyé
               - chaque jour, on renvoie un message qui affiche le nombre de naissance et le nombre de mort naturelle dans la
               colonie.
               - ce message s'affiche dans la configuration de naissance_morts_de_la_journee dans l'interface graphique.
